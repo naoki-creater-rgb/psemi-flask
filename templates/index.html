@@ -2,9 +2,6 @@
 
 
 {% block body %}
-<head>
-<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
-</head>
 <h1> トップページ </h1>
 <div class="form">
  <form action="/create" method="POST">
@@ -20,11 +17,6 @@
  <h2> タイトル : {{ task.title }}</h2>
  <p> 詳細 : {{ task.details }}</p>
  <a href="/delete/{{ task.id }}" role="button">Delete</a>
- <form action="/update/{{ task.id }}" method="POST">
-  <input type="text" name="new_title" />
-  <input type="text" name="new_details" />
-  <input type="submit" value="Update" />
- </form>
  </div>
 {% endfor %}
 
