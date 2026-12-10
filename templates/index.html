@@ -17,6 +17,11 @@
  <h2> タイトル : {{ task.title }}</h2>
  <p> 詳細 : {{ task.details }}</p>
  <a href="/delete/{{ task.id }}" role="button">Delete</a>
+ <form action="/update/{{ task.id }}" method="POST">
+  <input type="text" name="new_title" />
+  <input type="text" name="new_details" />
+  <input type="submit" value="Update" />
+ </form>
  </div>
 {% endfor %}
 
